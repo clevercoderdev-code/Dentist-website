@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmileCare Dental & Aesthetic Clinic | Baner, Pune</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display (for editorial italic accents) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#F0FDFA',   // Crisp Mint-Teal Tint (Clean & Welcoming)
+                            100: '#CCFBF1',  // Soft Clinical Teal Surface
+                            200: '#99F6E4',  // Subtle Teal Border Accent
+                            600: '#0D9488',  // Trustworthy Medical Teal (Accent & Highlights)
+                            700: '#0F172A',  // Deep Slate Navy (High-Contrast Headlines & Primary Buttons)
+                            800: '#1E293B',  // Refined Charcoal Slate (Hover)
+                            900: '#020617',  // Rich Obsidian
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .service-item { transition: all 0.25s ease; }
+        .fade-in { animation: fadeIn 0.35s ease-in-out; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased selection:bg-brand-100 selection:text-brand-800 overflow-x-hidden">
+
+    <!-- ==================== 1. HERO SECTION ==================== -->
+    <header class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 pt-4 pb-16 lg:pb-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+            
+            <!-- Left Column: Navigation + Headline + CTA -->
+            <div class="lg:col-span-6 flex flex-col justify-between py-2">
+                <!-- Minimal Top Nav -->
+                <nav class="flex items-center justify-between mb-6 lg:mb-0">
+                    <a href="#" class="flex items-center gap-2.5 group">
+                        <div class="w-9 h-9 rounded-full bg-brand-700 flex items-center justify-center text-[#E6C27A] shadow-sm group-hover:scale-105 transition shrink-0">
+                            <i data-lucide="sparkles" class="w-4 h-4"></i>
+                        </div>
+                        <div class="leading-tight">
+                            <span class="text-lg sm:text-xl font-semibold tracking-tight text-brand-700 block">Smile<span class="font-serif italic font-medium text-brand-600">Care</span></span>
+                            <span class="text-[9px] sm:text-[10px] uppercase tracking-widest text-slate-400 font-medium block -mt-0.5">Dental &amp; Aesthetic • Baner</span>
+                        </div>
+                    </a>
+                    
+                    <div class="flex items-center gap-1.5 sm:gap-2">
+                        <a href="tel:+919876543210" aria-label="Call Clinic" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-brand-200 flex items-center justify-center text-brand-700 hover:bg-brand-50 transition">
+                            <i data-lucide="phone" class="w-4 h-4"></i>
+                        </a>
+                        <button onclick="openModal('searchModal')" aria-label="Search treatments" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-brand-200 flex items-center justify-center text-brand-700 hover:bg-brand-50 transition">
+                            <i data-lucide="search" class="w-4 h-4"></i>
+                        </button>
+                        <button onclick="toggleMobileMenu()" aria-label="Open menu" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-brand-200 flex items-center justify-center text-brand-700 hover:bg-brand-50 transition">
+                            <i data-lucide="menu" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </nav>
+
+                <!-- Hero Copy -->
+                <div class="max-w-xl my-6 sm:my-8 lg:my-14">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-50 text-brand-700 text-[11px] sm:text-xs font-medium mb-5 border border-brand-200">
+                        <i data-lucide="star" class="w-3.5 h-3.5 fill-brand-600 text-brand-600 shrink-0"></i>
+                        <span>4.9 ★ from 210+ Google Reviews • Baner, Pune</span>
+                    </div>
+                    <h1 class="text-3xl sm:text-5xl xl:text-[4.1rem] font-normal tracking-tight leading-[1.1] text-brand-700 mb-5">
+                        Pain-Free Dental &amp;<br>
+                        <span class="font-serif italic font-normal text-brand-600">Skin Care</span> in Baner,<br>
+                        One Visit at a Time.
+                    </h1>
+                    <p class="text-slate-600 text-sm sm:text-lg leading-relaxed max-w-md mb-7">
+                        Gentle, anxiety-free dentistry and dermatologist-backed skin care with modern digital precision and 100% transparent treatment plans.
+                    </p>
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+                        <button onclick="openWhatsAppGeneral()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-brand-700 hover:bg-brand-800 text-white text-sm font-medium px-6 py-3.5 rounded-full transition shadow-lg shadow-brand-700/15 hover:-translate-y-0.5 cursor-pointer">
+                            <span>Book on WhatsApp</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#E6C27A]"></i>
+                        </button>
+                        <a href="#services" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 text-sm font-medium text-brand-700 hover:text-brand-900 px-5 py-3.5 rounded-full border border-brand-200 sm:border-transparent hover:bg-brand-50 transition">
+                            <span>Explore Treatments</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Trust Badges / Accreditations -->
+                <div class="pt-6 border-t border-slate-100">
+                    <p class="text-[11px] uppercase tracking-widest text-slate-400 font-medium mb-4">Clinical Standards &amp; Technology</p>
+                    <div class="flex flex-wrap items-center gap-6 sm:gap-8 text-slate-400 font-semibold text-sm tracking-tight opacity-85">
+                        <span class="hover:text-brand-700 transition">100% Sterile ISO</span>
+                        <span class="hover:text-brand-700 transition">IDA &amp; DCI Certified</span>
+                        <span class="hover:text-brand-700 transition">0% EMI Available</span>
+                        <span class="hover:text-brand-700 transition">Same-Day Slots</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Rounded Hero Visual Card -->
+            <div class="lg:col-span-6 relative min-h-[300px] sm:min-h-[480px] lg:min-h-[680px]">
+                <div class="w-full h-full rounded-[1.5rem] sm:rounded-[2rem] overflow-hidden relative bg-brand-100 shadow-sm border border-brand-200/60">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85" 
+                         alt="SmileCare Modern Dental & Aesthetic Suite in Baner, Pune" 
+                         onerror="this.src='https://placehold.co/900x1100/FAF7F2/0F2942?text=SmileCare+Baner'"
+                         class="w-full h-full object-cover object-center">
+                    
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-900/35 via-transparent to-transparent pointer-events-none"></div>
+
+                    <!-- Top-Right Contact Pill Button -->
+                    <button onclick="openBookingModal('Same-Day Consultation')" class="absolute top-4 right-4 sm:top-5 sm:right-5 bg-white/95 backdrop-blur-md hover:bg-white text-brand-700 text-xs sm:text-sm font-medium px-4 sm:px-5 py-2 sm:py-2.5 rounded-full shadow-md flex items-center gap-2 transition cursor-pointer">
+                        <span>Contact Us</span>
+                        <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-brand-600"></i>
+                    </button>
+
+                    <!-- Floating Glass Card -->
+                    <div class="flex flex-col absolute left-4 right-4 bottom-4 sm:right-auto sm:left-6 sm:bottom-10 bg-white/92 backdrop-blur-md border border-brand-200/80 p-3.5 sm:p-4 rounded-2xl shadow-xl sm:max-w-[260px]">
+                        <div class="flex items-center gap-1.5 mb-1.5">
+                            <span class="w-2 h-2 rounded-full bg-brand-600"></span>
+                            <span class="text-[10px] font-semibold uppercase tracking-wider text-brand-600">Same-Day Slots Open</span>
+                        </div>
+                        <p class="text-xs sm:text-sm font-semibold text-brand-700 leading-snug">Digital X-Ray &amp; Painless Laser Suite</p>
+                        <p class="text-[11px] text-slate-500 mt-0.5">Main Baner Road, Near Balewadi High Street.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. ABOUT US & LEAD CLINICIAN ==================== -->
+    <section id="about" class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-16 lg:py-24 border-t border-slate-100">
+        <!-- Section Header Pill -->
+        <div class="flex items-center justify-between mb-10 lg:mb-14">
+            <span class="px-4 py-1.5 rounded-full bg-brand-50 text-brand-700 border border-brand-200/70 text-xs font-medium">About Us &amp; Lead Clinician</span>
+            <a href="#services" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium text-brand-600 hover:text-brand-800 transition">
+                <span>View All Treatments</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+        </div>
+
+        <!-- Redesigned Editorial Lead Clinician Card -->
+        <div class="bg-gradient-to-br from-brand-50/80 via-white to-slate-50 rounded-[2.25rem] border border-brand-100/90 p-6 sm:p-10 lg:p-12 shadow-sm">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                
+                <!-- Left Column: Tall Framed Doctor Portrait with Floating Badges -->
+                <div class="lg:col-span-5">
+                    <div class="relative max-w-md mx-auto lg:mx-0">
+                        <!-- Subtle Decorative Offset Frame -->
+                        <div class="hidden sm:block absolute -inset-3 rounded-[2rem] border border-brand-200/60 bg-brand-50/40 -rotate-1 pointer-events-none"></div>
+                        
+                        <div class="relative rounded-[1.75rem] overflow-hidden shadow-xl border-4 border-white aspect-[4/5] bg-brand-100">
+                            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=85" 
+                                 alt="Dr. Rohan Kulkarni - Lead Clinician at SmileCare Baner, Pune"
+                                 onerror="this.src='https://placehold.co/600x750/F0FDFA/0F172A?text=Dr.+Rohan+Kulkarni'"
+                                 class="w-full h-full object-cover object-top">
+                            
+                            <!-- Bottom Gradient Nameplate -->
+                            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-brand-900/90 via-brand-900/50 to-transparent p-5 sm:p-6 text-white">
+                                <div class="flex items-center gap-2 mb-1">
+                                    <span class="w-2 h-2 rounded-full bg-brand-200"></span>
+                                    <span class="text-[10px] uppercase tracking-widest text-brand-100 font-semibold">Lead Clinician &amp; Founder</span>
+                                </div>
+                                <h3 class="text-xl sm:text-2xl font-semibold tracking-tight">Dr. Rohan Kulkarni</h3>
+                                <p class="text-xs text-slate-200 mt-0.5">MDS, BDS • Reg. No. A-24819</p>
+                            </div>
+                        </div>
+
+                        <!-- Floating Experience Badge -->
+                        <div class="absolute -top-3 -right-2 sm:-top-4 sm:-right-4 bg-white rounded-2xl shadow-lg border border-brand-100 px-4 py-3 text-center">
+                            <div class="text-2xl font-bold text-brand-700 leading-none">11+</div>
+                            <div class="text-[10px] uppercase tracking-wider text-brand-600 font-semibold mt-1">Years Exp.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Headline, Philosophy, Credentials & Stats -->
+                <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-brand-200 text-brand-600 text-[11px] font-semibold mb-4 shadow-sm">
+                            <i data-lucide="award" class="w-3.5 h-3.5"></i>
+                            <span>Conservative Dentist &amp; Aesthetic Smile Specialist</span>
+                        </div>
+
+                        <h2 class="text-2xl sm:text-3xl lg:text-[2.6rem] font-normal text-brand-700 leading-[1.2] tracking-tight mb-4">
+                            We believe visiting the dentist should feel <span class="font-serif italic text-brand-600">calm, gentle, and reassuring.</span>
+                        </h2>
+
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed border-l-2 border-brand-600 pl-4 italic">
+                            “At SmileCare Baner, we never rush an appointment. We show every digital scan on screen, explain honest treatment options upfront, and use minimally invasive techniques so you leave smiling comfortably.”
+                        </p>
+                    </div>
+
+                    <!-- Highlights Pills -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                        <div class="flex items-center gap-3 bg-white rounded-xl p-3 border border-slate-100 shadow-sm">
+                            <div class="w-9 h-9 rounded-lg bg-brand-50 text-brand-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="shield-check" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-brand-700">100% Sterile ISO Protocol</p>
+                                <p class="text-[11px] text-slate-500">Hospital-grade autoclave safety</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 bg-white rounded-xl p-3 border border-slate-100 shadow-sm">
+                            <div class="w-9 h-9 rounded-lg bg-brand-50 text-brand-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="scan" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-brand-700">Digital X-Ray &amp; Laser Suite</p>
+                                <p class="text-[11px] text-slate-500">Low-radiation, painless diagnostics</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stats Row -->
+                    <div class="grid grid-cols-3 gap-3 sm:gap-5 pt-4 border-t border-brand-200/60">
+                        <div class="bg-white rounded-2xl p-3.5 sm:p-4 border border-slate-100 shadow-sm">
+                            <div class="text-xl sm:text-3xl font-semibold text-brand-700 tracking-tight">4,500<span class="text-brand-600">+</span></div>
+                            <div class="text-[10px] sm:text-xs text-slate-500 mt-1">Happy Pune Patients</div>
+                        </div>
+                        <div class="bg-white rounded-2xl p-3.5 sm:p-4 border border-slate-100 shadow-sm">
+                            <div class="text-xl sm:text-3xl font-semibold text-brand-700 tracking-tight">1,200<span class="text-brand-600">+</span></div>
+                            <div class="text-[10px] sm:text-xs text-slate-500 mt-1">Single-Sitting RCTs</div>
+                        </div>
+                        <div class="bg-white rounded-2xl p-3.5 sm:p-4 border border-slate-100 shadow-sm">
+                            <div class="text-xl sm:text-3xl font-semibold text-brand-700 tracking-tight flex items-center gap-1">
+                                4.9<i data-lucide="star" class="w-4 h-4 sm:w-5 sm:h-5 fill-brand-600 text-brand-600"></i>
+                            </div>
+                            <div class="text-[10px] sm:text-xs text-slate-500 mt-1">Google Rating</div>
+                        </div>
+                    </div>
+
+                    <!-- CTA Row -->
+                    <div class="flex flex-wrap items-center gap-3 pt-2">
+                        <button onclick="openBookingModal('Consultation with Dr. Rohan Kulkarni')" class="inline-flex items-center gap-2 bg-brand-700 hover:bg-brand-800 text-white text-xs sm:text-sm font-medium px-6 py-3.5 rounded-full transition shadow-md cursor-pointer">
+                            <span>Book with Dr. Rohan</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4 text-brand-200"></i>
+                        </button>
+                        <div class="flex items-center gap-2 text-xs text-slate-500 px-2">
+                            <i data-lucide="badge-check" class="w-4 h-4 text-brand-600"></i>
+                            <span>IDA &amp; DCI Certified Member</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. OUR SERVICES SECTION ==================== -->
+    <section id="services" class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-16 lg:py-24 border-t border-slate-100">
+        <!-- Section Header Pill -->
+        <div class="flex items-center justify-between mb-12 lg:mb-16">
+            <span class="px-4 py-1.5 rounded-full bg-brand-50 text-brand-700 border border-brand-200/70 text-xs font-medium">Our Treatments</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+            
+            <!-- Left Column: Interactive Service List -->
+            <div class="lg:col-span-4 flex flex-col justify-center divide-y divide-slate-100 border-t border-b border-slate-100" id="servicesList">
+                <!-- Populated by JS -->
+            </div>
+
+            <!-- Middle Column: Service Image -->
+            <div class="lg:col-span-4 min-h-[320px] sm:min-h-[400px]">
+                <div class="w-full h-full rounded-[2rem] overflow-hidden bg-brand-50 shadow-sm relative">
+                    <img id="serviceImage" 
+                         src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=800&q=85" 
+                         alt="SmileCare Dental Treatment"
+                         onerror="this.src='https://placehold.co/600x700/e8eef5/3c5875?text=Treatment'"
+                         class="w-full h-full object-cover transition duration-500">
+                    <span id="serviceFeeBadge" class="absolute top-4 left-4 bg-white/95 backdrop-blur-sm text-brand-800 text-xs font-semibold px-3.5 py-1.5 rounded-full shadow-sm">
+                        Starts ₹3,500 • Demo Fee
+                    </span>
+                </div>
+            </div>
+
+            <!-- Right Column: Service Detail Card -->
+            <div class="lg:col-span-4 bg-brand-50/70 rounded-[2rem] p-8 sm:p-10 flex flex-col justify-between border border-brand-100/80">
+                <div id="serviceDetailContent" class="fade-in">
+                    <h3 id="serviceQuote" class="text-2xl sm:text-3xl font-normal text-brand-700 leading-snug tracking-tight mb-6">
+                        Save your natural tooth in a <span class="font-serif italic text-brand-600">single comfortable visit</span> using digital apex locators and gentle anesthesia.
+                    </h3>
+                    <p id="serviceSubdesc" class="text-sm text-slate-500 leading-relaxed mb-8">
+                        Root Canal Therapy (Single-Sitting / Pain-Managed) with digital X-rays and transparent pricing.
+                    </p>
+                </div>
+
+                <div>
+                    <!-- Specialist Avatars -->
+                    <div class="flex items-center justify-between pt-6 border-t border-brand-200/60 mb-6">
+                        <div class="flex items-center -space-x-2.5">
+                            <img class="w-9 h-9 rounded-full border-2 border-white object-cover" src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=150&q=80" alt="Dr. Rohan Kulkarni">
+                            <img class="w-9 h-9 rounded-full border-2 border-white object-cover" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=150&q=80" alt="SmileCare Specialist">
+                            <img class="w-9 h-9 rounded-full border-2 border-white object-cover" src="https://images.unsplash.com/photo-1594824436998-058a23116fc1?auto=format&fit=crop&w=150&q=80" alt="Skin Specialist">
+                        </div>
+                        <span class="text-xs font-medium text-brand-700">Dental &amp; Skin Specialists</span>
+                    </div>
+
+                    <div class="flex items-center justify-end">
+                        <button onclick="openBookingModal(currentServiceTitle)" class="inline-flex items-center gap-2 bg-slate-900 hover:bg-brand-800 text-white text-xs sm:text-sm font-medium px-6 py-3 rounded-full transition cursor-pointer">
+                            <span>Book This Treatment</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== 4. TESTIMONIALS SECTION ==================== -->
+    <section id="testimonials" class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-16 lg:py-24 border-t border-slate-100">
+        <!-- Section Header Pill -->
+        <div class="flex items-center justify-between mb-12 lg:mb-16">
+            <span class="px-4 py-1.5 rounded-full bg-brand-50 text-brand-700 border border-brand-200/70 text-xs font-medium">Patient Stories — Baner &amp; Balewadi</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            
+            <!-- Left: Patient Portrait -->
+            <div class="lg:col-span-5 flex items-end gap-4">
+                <div class="hidden sm:block w-24 h-28 rounded-2xl overflow-hidden opacity-75 shadow-sm flex-shrink-0">
+                    <img id="testimonialThumb" src="https://images.unsplash.com/photo-1614283233556-f35b0c801ef1?auto=format&fit=crop&w=400&q=85" 
+                         alt="Next patient"
+                         onerror="this.src='https://placehold.co/200x250/F0FDFA/0F172A?text=Patient'"
+                         class="w-full h-full object-cover object-top">
+                </div>
+                <div class="w-full max-w-sm h-[360px] sm:h-[420px] rounded-[2rem] overflow-hidden shadow-md bg-brand-50">
+                    <img id="testimonialImage" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=85" 
+                         alt="Sneha Patwardhan - SmileCare Patient Review"
+                         onerror="this.src='https://placehold.co/600x700/F0FDFA/0F172A?text=Sneha+Patwardhan'"
+                         class="w-full h-full object-cover object-top transition duration-500">
+                </div>
+            </div>
+
+            <!-- Right: Quote & Rating -->
+            <div class="lg:col-span-7 flex flex-col justify-between h-full">
+                <div id="testimonialTextWrap" class="fade-in">
+                    <blockquote id="testimonialQuote" class="text-2xl sm:text-3xl lg:text-[2.15rem] font-normal text-brand-700 leading-[1.35] tracking-tight mb-6">
+                        — I was terrified of root canals, but <span class="font-serif italic text-brand-600">Dr. Rohan</span> completed mine in a single sitting with <span class="font-serif italic text-brand-600">zero pain.</span> Everything was shown on the monitor and pricing was explained upfront.
+                    </blockquote>
+                    <p id="testimonialAuthor" class="text-right text-sm font-medium text-brand-600 mb-10">
+                        Sneha Patwardhan — Baner Road, Pune
+                    </p>
+                </div>
+
+                <!-- Rating Summary -->
+                <div class="pt-6 border-t border-slate-100 flex flex-wrap items-end justify-between gap-6">
+                    <div>
+                        <p class="text-[11px] uppercase tracking-wider text-slate-400 font-medium mb-1">Google Rating • Baner</p>
+                        <div class="flex items-baseline gap-1">
+                            <span id="testimonialScore" class="text-4xl font-medium text-brand-700 tracking-tight">4.9</span>
+                            <span class="text-sm text-slate-400">/5</span>
+                        </div>
+                        <div class="flex items-center gap-1 mt-1.5 text-amber-400">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                    </div>
+
+                    <!-- Prev / Counter / Next -->
+                    <!-- Prev / Next -->
+                    <div class="flex items-center gap-6">
+                        <button onclick="changeTestimonial(-1)" class="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 hover:text-brand-700 transition cursor-pointer">
+                            <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                            <span>Previous</span>
+                        </button>
+                        <button onclick="changeTestimonial(1)" class="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 hover:text-brand-700 transition cursor-pointer">
+                            <span>Next</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. FOOTER & LOCATION ==================== -->
+    <footer class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 pt-8 pb-24 sm:pb-10">
+        <div class="bg-brand-50/90 rounded-[2.5rem] px-6 sm:px-10 lg:px-14 py-14 lg:py-16 border border-brand-100">
+            
+            <!-- Top Footer Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-12 border-b border-brand-200/60">
+                <!-- Left: CTA Headline + Map Preview -->
+                <div class="lg:col-span-5">
+                    <h2 class="text-3xl sm:text-4xl font-normal text-brand-700 leading-tight tracking-tight mb-6">
+                        Illuminate Your <span class="font-serif italic text-brand-600">Smile</span> with<br>
+                        <span class="font-serif italic text-brand-600">Confidence &amp; Care</span>
+                    </h2>
+                    <div class="flex flex-wrap gap-3 mb-6">
+                        <button onclick="openWhatsAppGeneral()" class="inline-flex items-center gap-2 bg-slate-900 hover:bg-brand-800 text-white text-xs font-medium px-5 py-3 rounded-full transition cursor-pointer">
+                            <span>Book on WhatsApp</span>
+                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                        </button>
+                        <a href="tel:+919876543210" class="inline-flex items-center gap-2 bg-white border border-brand-200 text-brand-800 text-xs font-medium px-5 py-3 rounded-full hover:bg-brand-100 transition">
+                            <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+                            <span>+91 98765 43210</span>
+                        </a>
+                    </div>
+                    <form onsubmit="handleQuickSubscribe(event)" class="relative max-w-sm">
+                        <input id="footerEmail" type="email" required placeholder="Enter email for a callback" 
+                               class="w-full bg-transparent border-b border-slate-400 focus:border-brand-700 py-2.5 pr-10 text-sm text-slate-800 placeholder-slate-400 focus:outline-none transition">
+                        <button type="submit" aria-label="Submit email" class="absolute right-0 top-2.5 text-brand-700 hover:translate-x-0.5 hover:-translate-y-0.5 transition">
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </form>
+                    <p id="subscribeMsg" class="text-xs text-emerald-700 mt-2 hidden">Thank you! Our Baner clinic reception will reach out shortly.</p>
+                </div>
+
+                <!-- Right: Address, Hours & Map -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-sm">
+                        <div>
+                            <p class="text-[11px] uppercase tracking-wider text-slate-400 font-medium mb-1.5">Clinic Address (Baner)</p>
+                            <p class="text-slate-700 leading-relaxed">
+                                204, Sapphire Chambers, Above Wellness Forever, Main Baner Road, Near Balewadi High Street Junction, Baner, Pune 411045
+                            </p>
+                        </div>
+                        <div>
+                            <p class="text-[11px] uppercase tracking-wider text-slate-400 font-medium mb-1.5">Opening Hours</p>
+                            <p class="text-slate-700">Mon – Sat: 9:30 AM – 8:30 PM</p>
+                            <p class="text-brand-600 text-xs mt-1">Sunday: By Prior Appointment Only</p>
+                            <p class="text-slate-500 text-xs mt-1">Parking &amp; Wheelchair Lift Available</p>
+                        </div>
+                    </div>
+                    <!-- Embedded Map -->
+                    <div class="rounded-2xl overflow-hidden border border-brand-200/60 h-44 relative bg-slate-200">
+                        <iframe 
+                            title="SmileCare Dental & Aesthetic Clinic Baner Pune Map"
+                            src="https://www.openstreetmap.org/export/embed.html?bbox=73.7700%2C18.5500%2C73.8020%2C18.5700&amp;layer=mapnik&amp;marker=18.5590%2C73.7868" 
+                            class="w-full h-full border-0"
+                            loading="lazy">
+                        </iframe>
+                        <a href="https://maps.google.com/?q=Baner+Road+Pune" target="_blank" rel="noopener noreferrer" class="absolute bottom-2.5 right-2.5 px-3 py-1.5 rounded-lg bg-white text-brand-800 text-[11px] font-semibold shadow hover:bg-brand-50 transition">
+                            Open in Google Maps ↗
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 text-xs text-slate-500">
+                <p>© 2026 SmileCare Dental &amp; Aesthetic Clinic, Baner, Pune. Demo Preview Website.</p>
+                <div class="flex items-center gap-6">
+                    <a href="#about" class="hover:text-brand-700 transition">About Dr. Rohan</a>
+                    <a href="#services" class="hover:text-brand-700 transition">Treatments</a>
+                    <a href="#testimonials" class="hover:text-brand-700 transition">Reviews</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MOBILE MENU OVERLAY ==================== -->
+    <div id="mobileMenu" class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-50 hidden opacity-0 transition-opacity duration-200">
+        <div class="absolute right-0 top-0 bottom-0 w-72 bg-white shadow-2xl p-6 flex flex-col justify-between">
+            <div>
+                <div class="flex items-center justify-between mb-10">
+                    <span class="text-lg font-semibold text-brand-700">Smile<span class="font-serif italic">Care</span></span>
+                    <button onclick="toggleMobileMenu()" class="w-9 h-9 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-slate-50">
+                        <i data-lucide="x" class="w-4 h-4"></i>
+                    </button>
+                </div>
+                <nav class="flex flex-col gap-5 text-lg font-normal text-brand-700">
+                    <a href="#" onclick="toggleMobileMenu()" class="hover:text-brand-900">Home</a>
+                    <a href="#about" onclick="toggleMobileMenu()" class="hover:text-brand-900">About Dr. Rohan</a>
+                    <a href="#services" onclick="toggleMobileMenu()" class="hover:text-brand-900">Treatments</a>
+                    <a href="#testimonials" onclick="toggleMobileMenu()" class="hover:text-brand-900">Patient Stories</a>
+                </nav>
+            </div>
+            <button onclick="toggleMobileMenu(); openWhatsAppGeneral();" class="w-full bg-slate-900 text-white text-sm font-medium py-3.5 rounded-full flex items-center justify-center gap-2">
+                <span>Book on WhatsApp</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== WHATSAPP BOOKING MODAL ==================== -->
+    <div id="bookingModal" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-[2rem] max-w-md w-full p-7 sm:p-8 shadow-2xl relative fade-in">
+            <button onclick="closeModal('bookingModal')" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full border border-slate-200 flex items-center justify-center text-slate-500 hover:bg-slate-50">
+                <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+
+            <span class="px-3 py-1 rounded-full bg-brand-50 text-brand-700 text-xs font-medium">Instant WhatsApp Slot</span>
+            <h3 class="text-2xl font-normal text-brand-700 mt-3 mb-1">Book <span id="modalTreatmentTitle" class="font-serif italic">Consultation</span></h3>
+            <p class="text-xs text-slate-500 mb-6">SmileCare Baner — Same-day appointments available.</p>
+
+            <form onsubmit="submitModalBooking(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-medium text-slate-600 mb-1">Your Name *</label>
+                    <input type="text" id="modalPatientName" required placeholder="e.g., Rahul Sharma" class="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm focus:outline-none focus:border-brand-600">
+                </div>
+                <div>
+                    <label class="block text-xs font-medium text-slate-600 mb-1">Preferred Day &amp; Time *</label>
+                    <select id="modalPreferredSlot" class="w-full rounded-xl border border-slate-200 px-3 py-2.5 text-sm bg-white focus:outline-none focus:border-brand-600">
+                        <option value="Today - Evening (5 PM - 8:30 PM)">Today — Evening (5:00 PM – 8:30 PM)</option>
+                        <option value="Tomorrow - Morning (10 AM - 1 PM)">Tomorrow — Morning (10:00 AM – 1:00 PM)</option>
+                        <option value="Tomorrow - Evening (5 PM - 8:30 PM)">Tomorrow — Evening (5:00 PM – 8:30 PM)</option>
+                        <option value="This Weekend (Sat / Sun)">This Weekend (Sat / Sun)</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full bg-slate-900 hover:bg-brand-800 text-white text-sm font-medium py-3.5 rounded-full transition mt-2 cursor-pointer">
+                    Continue to WhatsApp Booking →
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== SEARCH MODAL ==================== -->
+    <div id="searchModal" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 hidden items-start justify-center pt-20 p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl relative fade-in">
+            <div class="flex items-center gap-3 border-b border-slate-100 pb-3">
+                <i data-lucide="search" class="w-5 h-5 text-slate-400"></i>
+                <input type="text" id="quickSearchInput" onkeyup="filterSearchResults()" placeholder="Search treatments (Root Canal, Aligners, Laser Skin...)" class="w-full text-sm focus:outline-none text-slate-700">
+                <button onclick="closeModal('searchModal')" class="text-slate-400 hover:text-slate-700">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div id="searchResults" class="mt-4 space-y-2 max-h-64 overflow-y-auto text-sm"></div>
+        </div>
+    </div>
+
+    <!-- ==================== FLOATING AI CLINIC ASSISTANT ==================== -->
+    <div class="fixed bottom-4 right-4 z-50 flex flex-col items-end">
+        <div id="assistantDrawer" class="hidden mb-3 w-[calc(100vw-2rem)] sm:w-96 max-h-[82vh] bg-white rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden">
+            <div class="bg-brand-700 text-white p-4 flex items-center justify-between shrink-0">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-full bg-white/15 flex items-center justify-center">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-sm leading-tight">SmileCare Assistant</p>
+                        <p class="text-[11px] text-brand-100 flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-300"></span> Online • Baner Clinic
+                        </p>
+                    </div>
+                </div>
+                <button onclick="toggleAssistant()" aria-label="Close Assistant" class="p-1.5 rounded-lg hover:bg-white/15 text-white cursor-pointer">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+
+            <div id="chatMessages" class="p-4 space-y-3 overflow-y-auto flex-1 bg-slate-50 text-xs sm:text-sm">
+                <div class="bg-white p-3.5 rounded-2xl rounded-tl-none border border-slate-100 shadow-sm text-slate-700 leading-relaxed">
+                    Namaste! 👋 Welcome to <strong>SmileCare Baner</strong>. Tap a quick option below or book a same-day slot with Dr. Rohan Kulkarni.
+                </div>
+            </div>
+
+            <div id="chatBookingBox" class="hidden p-4 bg-brand-50 border-t border-brand-100 shrink-0">
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-xs font-bold text-brand-800 uppercase tracking-wide">Quick Appointment Request</span>
+                    <button onclick="hideChatBookingForm()" class="text-xs text-slate-500 hover:text-slate-800 cursor-pointer">Cancel</button>
+                </div>
+                <form onsubmit="generateWhatsAppFromChat(event)" class="space-y-2.5">
+                    <input type="text" id="chatName" required placeholder="Patient Name *" class="w-full px-3 py-2.5 rounded-xl bg-white border border-brand-200 text-xs focus:outline-none focus:border-brand-700">
+                    <input type="tel" id="chatPhone" required placeholder="Phone / WhatsApp Number *" class="w-full px-3 py-2.5 rounded-xl bg-white border border-brand-200 text-xs focus:outline-none focus:border-brand-700">
+                    <input type="text" id="chatSlot" required placeholder="Preferred Day/Slot (e.g., Today 6 PM) *" class="w-full px-3 py-2.5 rounded-xl bg-white border border-brand-200 text-xs focus:outline-none focus:border-brand-700">
+                    <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-brand-800 text-white font-semibold text-xs transition cursor-pointer">
+                        Send Details on WhatsApp ↗
+                    </button>
+                </form>
+            </div>
+
+            <div class="p-3 bg-white border-t border-slate-100 shrink-0">
+                <div class="flex flex-wrap gap-1.5">
+                    <button onclick="handleQuickChip('Clinic Timings')" class="px-3 py-1.5 rounded-full bg-brand-50 hover:bg-brand-100 text-brand-800 text-xs font-medium cursor-pointer">🕒 Clinic Timings</button>
+                    <button onclick="handleQuickChip('Book Appointment')" class="px-3 py-1.5 rounded-full bg-slate-900 hover:bg-brand-800 text-white text-xs font-medium cursor-pointer">📅 Book Slot</button>
+                    <button onclick="handleQuickChip('Root Canal / Skin Info')" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-medium cursor-pointer">🦷 RCT &amp; Skin Info</button>
+                    <button onclick="handleQuickChip('Location & Parking')" class="px-3 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-medium cursor-pointer">📍 Location</button>
+                </div>
+            </div>
+        </div>
+
+        <button onclick="toggleAssistant()" class="inline-flex items-center gap-2 px-4 sm:px-5 py-3 sm:py-3.5 rounded-full bg-brand-700 hover:bg-brand-800 text-white shadow-xl border border-[#E6C27A]/40 active:scale-95 transition-all cursor-pointer">
+            <span class="relative flex h-2.5 w-2.5">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#E6C27A] opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#E6C27A]"></span>
+            </span>
+            <span class="text-xs sm:text-sm font-medium">Ask Clinic Assistant</span>
+        </button>
+    </div>
+
+    <!-- ==================== INTERACTIVE LOGIC ==================== -->
+    <script>
+        const CLINIC_WHATSAPP = "919876543210";
+
+        const services = [
+            {
+                id: '01',
+                title: 'Root Canal Therapy',
+                fee: 'Starts ₹3,500 • Demo Fee',
+                shortDesc: 'Single-sitting, pain-managed endodontics.',
+                quoteHtml: 'Save your natural tooth in a <span class="font-serif italic text-brand-600">single comfortable visit</span> using digital apex locators and gentle anesthesia.',
+                detail: 'Root Canal Therapy (Single-Sitting / Pain-Managed) with digital X-rays and transparent pricing.',
+                image: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=85'
+            },
+            {
+                id: '02',
+                title: 'Clear Aligners & Braces',
+                fee: '3D Scan Consult • ₹500',
+                shortDesc: 'Discreet invisible aligners & ceramic braces.',
+                quoteHtml: 'Discreet, removable <span class="font-serif italic text-brand-600">invisible aligners</span> and modern ceramic braces with <span class="font-serif italic text-brand-600">3D digital smile</span> previews.',
+                detail: 'Custom orthodontic plans for teens and adults with flexible 0% EMI options.',
+                image: 'https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=800&q=85'
+            },
+            {
+                id: '03',
+                title: 'Whitening & Smile Makeover',
+                fee: 'Starts ₹4,999 • 45 Mins',
+                shortDesc: 'Brighten up to 6 shades & porcelain veneers.',
+                quoteHtml: 'A confident <span class="font-serif italic text-brand-600">smile</span> changes everything. Brighten stained teeth up to <span class="font-serif italic text-brand-600">6 shades safely</span> in one session.',
+                detail: 'In-office teeth whitening, custom porcelain veneers, and digital smile design.',
+                image: 'https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=800&q=85'
+            },
+            {
+                id: '04',
+                title: 'Laser Skin & Acne Care',
+                fee: 'Skin Consult • ₹600',
+                shortDesc: 'Acne, pigmentation & laser toning.',
+                quoteHtml: 'US-FDA approved <span class="font-serif italic text-brand-600">laser toning,</span> chemical peels, and medical acne scar treatments for <span class="font-serif italic text-brand-600">naturally clear skin.</span>',
+                detail: 'Dermatologist-backed treatments tailored for Indian skin tones in Pune.',
+                image: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=85'
+            },
+            {
+                id: '05',
+                title: 'Dental Implants & Crowns',
+                fee: 'Lifetime Warranty • EMI',
+                shortDesc: 'Swiss/German titanium implants & Zirconia.',
+                quoteHtml: 'Permanent, natural-looking <span class="font-serif italic text-brand-600">Swiss/German implants</span> and metal-free <span class="font-serif italic text-brand-600">Zirconia crowns.</span>',
+                detail: 'Single tooth replacements and full-mouth rehabilitation with long-term warranty.',
+                image: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=85'
+            },
+            {
+                id: '06',
+                title: 'Preventive Checkup & Scaling',
+                fee: 'Starts ₹999 • Painless',
+                shortDesc: 'Ultrasonic cleaning & intraoral camera scan.',
+                quoteHtml: 'Gentle ultrasonic <span class="font-serif italic text-brand-600">plaque removal,</span> stain polishing, and intraoral camera checkup for <span class="font-serif italic text-brand-600">healthy gums.</span>',
+                detail: 'Recommended every 6 months to prevent cavities and keep your smile fresh.',
+                image: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=85'
+            }
+        ];
+
+        let activeServiceIndex = 0;
+        let currentServiceTitle = services[0].title;
+
+        function renderServices() {
+            const listEl = document.getElementById('servicesList');
+            listEl.innerHTML = services.map((s, idx) => {
+                const isActive = idx === activeServiceIndex;
+                return `
+                    <button onclick="selectService(${idx})" class="service-item w-full text-left py-4 px-2 group focus:outline-none cursor-pointer">
+                        <div class="flex items-start justify-between gap-4">
+                            <div>
+                                <div class="flex items-baseline gap-2">
+                                    <span class="text-lg sm:text-xl ${isActive ? 'text-brand-700 font-medium' : 'text-slate-400 font-normal group-hover:text-brand-600'} transition">
+                                        ${s.title}
+                                    </span>
+                                    <span class="text-[11px] font-medium ${isActive ? 'text-brand-600' : 'text-slate-300'}">(${s.id})</span>
+                                </div>
+                                ${isActive ? `<p class="text-xs text-slate-500 mt-1 fade-in">${s.shortDesc}</p>` : ''}
+                            </div>
+                            <i data-lucide="${isActive ? 'arrow-up-right' : 'arrow-right'}" class="w-4 h-4 mt-1.5 ${isActive ? 'text-brand-700' : 'text-slate-300 group-hover:text-brand-600'} transition flex-shrink-0"></i>
+                        </div>
+                    </button>
+                `;
+            }).join('');
+            lucide.createIcons();
+        }
+
+        function selectService(index) {
+            activeServiceIndex = index;
+            const s = services[index];
+            currentServiceTitle = s.title;
+
+            const img = document.getElementById('serviceImage');
+            img.style.opacity = '0.4';
+            setTimeout(() => {
+                img.src = s.image;
+                img.alt = s.title;
+                img.style.opacity = '1';
+            }, 150);
+
+            document.getElementById('serviceFeeBadge').textContent = s.fee;
+            document.getElementById('serviceQuote').innerHTML = s.quoteHtml;
+            document.getElementById('serviceSubdesc').textContent = s.detail;
+            
+            const content = document.getElementById('serviceDetailContent');
+            content.classList.remove('fade-in');
+            void content.offsetWidth;
+            content.classList.add('fade-in');
+
+            renderServices();
+        }
+
+        const testimonials = [
+            {
+                quoteHtml: '— I was terrified of root canals, but <span class="font-serif italic text-brand-600">Dr. Rohan</span> completed mine in a single sitting with <span class="font-serif italic text-brand-600">zero pain.</span> Everything was shown on the monitor and pricing was explained upfront.',
+                author: 'Sneha Patwardhan — Baner Road • Root Canal',
+                score: '4.9',
+                image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=85',
+                thumb: 'https://images.unsplash.com/photo-1614283233556-f35b0c801ef1?auto=format&fit=crop&w=400&q=85'
+            },
+            {
+                quoteHtml: '— Visited for stubborn pigmentation and <span class="font-serif italic text-brand-600">laser skin toning</span> before my wedding. Very hygienic clinic near <span class="font-serif italic text-brand-600">Balewadi High Street</span> with genuine advice.',
+                author: 'Ananya Deshmukh — Balewadi • Laser Skin Care',
+                score: '5.0',
+                image: 'https://images.unsplash.com/photo-1614283233556-f35b0c801ef1?auto=format&fit=crop&w=800&q=85',
+                thumb: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=85'
+            },
+            {
+                quoteHtml: '— Got a <span class="font-serif italic text-brand-600">same-day evening slot</span> after work for a chipped tooth. Super easy WhatsApp booking, zero waiting time, and the restoration looks <span class="font-serif italic text-brand-600">completely natural.</span>',
+                author: 'Vikram Joshi — Aundh / Baner • Smile Care',
+                score: '4.9',
+                image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=85',
+                thumb: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=85'
+            }
+        ];
+
+        let activeTestimonial = 0;
+
+        function changeTestimonial(dir) {
+            activeTestimonial = (activeTestimonial + dir + testimonials.length) % testimonials.length;
+            const t = testimonials[activeTestimonial];
+            
+            document.getElementById('testimonialQuote').innerHTML = t.quoteHtml;
+            document.getElementById('testimonialAuthor').textContent = t.author;
+            document.getElementById('testimonialScore').textContent = t.score;
+            document.getElementById('testimonialImage').src = t.image;
+            document.getElementById('testimonialThumb').src = t.thumb;
+
+            const wrap = document.getElementById('testimonialTextWrap');
+            wrap.classList.remove('fade-in');
+            void wrap.offsetWidth;
+            wrap.classList.add('fade-in');
+        }
+
+        // WhatsApp & Modal Logic
+        function openWhatsAppGeneral() {
+            const msg = encodeURIComponent(
+                "Hello SmileCare Baner! I would like to book an appointment with Dr. Rohan Kulkarni. Please share available slots."
+            );
+            window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=${msg}`, "_blank", "noopener,noreferrer");
+        }
+
+        function openBookingModal(treatmentName = 'General Consultation') {
+            currentServiceTitle = treatmentName;
+            document.getElementById('modalTreatmentTitle').textContent = treatmentName;
+            openModal('bookingModal');
+        }
+
+        function submitModalBooking(e) {
+            e.preventDefault();
+            const name = document.getElementById('modalPatientName').value.trim();
+            const slot = document.getElementById('modalPreferredSlot').value;
+            const msg = encodeURIComponent(
+                `Hello SmileCare Baner! I'd like to book an appointment.\n\n• Patient Name: ${name}\n• Treatment: ${currentServiceTitle}\n• Preferred Slot: ${slot}`
+            );
+            closeModal('bookingModal');
+            window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=${msg}`, "_blank", "noopener,noreferrer");
+        }
+
+        function openModal(id) {
+            const m = document.getElementById(id);
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+            if (id === 'searchModal') {
+                filterSearchResults();
+                setTimeout(() => document.getElementById('quickSearchInput').focus(), 100);
+            }
+        }
+
+        function closeModal(id) {
+            const m = document.getElementById(id);
+            m.classList.add('hidden');
+            m.classList.remove('flex');
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                setTimeout(() => menu.classList.remove('opacity-0'), 10);
+            } else {
+                menu.classList.add('opacity-0');
+                setTimeout(() => menu.classList.add('hidden'), 200);
+            }
+        }
+
+        function handleQuickSubscribe(e) {
+            e.preventDefault();
+            document.getElementById('footerEmail').value = '';
+            const msg = document.getElementById('subscribeMsg');
+            msg.classList.remove('hidden');
+            setTimeout(() => msg.classList.add('hidden'), 4000);
+        }
+
+        function filterSearchResults() {
+            const q = document.getElementById('quickSearchInput').value.toLowerCase();
+            const filtered = services.filter(s => s.title.toLowerCase().includes(q) || s.shortDesc.toLowerCase().includes(q));
+            const res = document.getElementById('searchResults');
+            if (filtered.length === 0) {
+                res.innerHTML = `<p class="text-slate-400 text-xs py-2">No treatments found for "${q}".</p>`;
+                return;
+            }
+            res.innerHTML = filtered.map(s => `
+                <button onclick="closeModal('searchModal'); openBookingModal('${s.title}');" class="w-full text-left p-3 rounded-xl hover:bg-brand-50 flex items-center justify-between transition cursor-pointer">
+                    <div>
+                        <p class="font-medium text-brand-700">${s.title}</p>
+                        <p class="text-xs text-slate-500">${s.fee} • ${s.shortDesc}</p>
+                    </div>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400"></i>
+                </button>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        // AI Clinic Assistant Drawer
+        function toggleAssistant() {
+            document.getElementById('assistantDrawer').classList.toggle('hidden');
+        }
+
+        function appendChatMessage(text, sender = "bot") {
+            const feed = document.getElementById("chatMessages");
+            const bubble = document.createElement("div");
+            bubble.className = sender === "user"
+                ? "bg-brand-700 text-white p-3 rounded-2xl rounded-tr-none ml-8 leading-relaxed"
+                : "bg-white p-3.5 rounded-2xl rounded-tl-none border border-slate-100 shadow-sm text-slate-700 leading-relaxed mr-4";
+            bubble.innerHTML = text;
+            feed.appendChild(bubble);
+            feed.scrollTop = feed.scrollHeight;
+        }
+
+        function handleQuickChip(topic) {
+            appendChatMessage(topic, "user");
+            const bookingBox = document.getElementById("chatBookingBox");
+            setTimeout(() => {
+                if (topic === "Clinic Timings") {
+                    bookingBox.classList.add("hidden");
+                    appendChatMessage("🕒 <strong>Clinic Hours:</strong><br>• Mon – Sat: 9:30 AM to 8:30 PM<br>• Sunday: By prior appointment<br><br>Same-day evening slots are usually available!");
+                } else if (topic === "Book Appointment") {
+                    appendChatMessage("Great! Fill in the 3 quick details below to generate your instant WhatsApp booking request:");
+                    bookingBox.classList.remove("hidden");
+                } else if (topic === "Root Canal / Skin Info") {
+                    bookingBox.classList.add("hidden");
+                    appendChatMessage("🦷 <strong>Single-Sitting Root Canal:</strong> Pain-managed with digital anesthesia (Starts ₹3,500 demo).<br>✨ <strong>Skin & Laser Care:</strong> US-FDA approved acne, pigmentation & glow treatments (Consult ₹600).");
+                } else if (topic === "Location & Parking") {
+                    bookingBox.classList.add("hidden");
+                    appendChatMessage("📍 <strong>Address:</strong> 204, Sapphire Chambers, Main Baner Road, near Balewadi High Street Junction, Pune.<br>🚗 Dedicated patient parking + elevator access available.");
+                }
+            }, 200);
+        }
+
+        function hideChatBookingForm() {
+            document.getElementById("chatBookingBox").classList.add("hidden");
+        }
+
+        function generateWhatsAppFromChat(e) {
+            e.preventDefault();
+            const name = document.getElementById("chatName").value.trim();
+            const phone = document.getElementById("chatPhone").value.trim();
+            const slot = document.getElementById("chatSlot").value.trim();
+            const msg = encodeURIComponent(
+                `Hello SmileCare Baner! Booking request via Clinic Assistant:\n\n• Patient Name: ${name}\n• Phone/WhatsApp: ${phone}\n• Preferred Day/Slot: ${slot}`
+            );
+            appendChatMessage(`✅ Ready! Opening WhatsApp with your booking details for <strong>${slot}</strong>...`);
+            hideChatBookingForm();
+            window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=${msg}`, "_blank", "noopener,noreferrer");
+        }
+
+        window.onload = function() {
+            renderServices();
+            lucide.createIcons();
+        };
+    </script>
+</body>
+</html>
